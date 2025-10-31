@@ -7,12 +7,14 @@ import java.util.Scanner;
 public class Main {
     /**
      * Metode utama untuk menjalankan program
-     * @param args argumen baris perintah (tidak diguunakan)
+     * @param args argumen baris perintah (tidak digunakan)
      */
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
         Kost kost1 = new Kost("Kost Damai", "Jl. Mawar No. 12", 800000);
 
+
+        System.out.println("Sistem Manjamen Kost");
         System.out.print("Masukkan nama penyewa: ");
         String nama = input.nextLine();
         System.out.print("Masukkan lama sewa (bulan): ");
